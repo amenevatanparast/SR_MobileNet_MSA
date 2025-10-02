@@ -56,48 +56,30 @@ To train the model:
 python train.py --dataset_path /path/to/dataset --epochs 50 --batch_size 16
 
 📈 Results
-Model	Accuracy	Precision	Recall	F1-score	#Params
-Baseline MobileNet	95.39%	96.00%	94.74%	95.36%	~0.94M
-MobileNet-MS	98.03%	98.67%	97.37%	98.04%	~0.94M
-MobileNet-MSA	98.68%	100.00%	97.37%	98.69%	~0.98M
-SR-MobileNet-MSA	99.34%	98.70%	100.00%	99.35%	~1.01M
-🔍 Interpretability
+| Model                | Accuracy   | Precision  | Recall      | F1-score   | #Params    |
+| -------------------- | ---------- | ---------- | ----------- | ---------- | ---------- |
+| Baseline MobileNet   | 95.39%     | 96.00%     | 94.74%      | 95.36%     | ~0.94M     |
+| MobileNet-MS         | 98.03%     | 98.67%     | 97.37%      | 98.04%     | ~0.94M     |
+| MobileNet-MSA        | 98.68%     | 100.00%    | 97.37%      | 98.69%     | ~0.98M     |
+| **SR-MobileNet-MSA** | **99.34%** | **98.70%** | **100.00%** | **99.35%** | **~1.01M** |
 
-We used Grad-CAM to visualize salient regions influencing the classification decisions.
-Example heatmaps are available in the results/ folder.
+
 
 📑 Citation
 
 If you use this code or dataset, please cite:
 
-@article{your2025dwm,
-  title={SR-MobileNet-MSA: A Lightweight Multi-Scale Attention Network with Super-Resolution for Automated Diagnosis of Dandy-Walker Malformation in Fetal Ultrasound},
-  author={Your Name and Co-authors},
+@  title={SR-MobileNet-MSA: A Lightweight Multi-Scale Attention Network with Super-Resolution for Automated Diagnosis of Dandy-Walker Malformation in Fetal Ultrasound},
+  author={Amene Vatanparast, Mansoor Fateh, Hoda Mashayekhi},
   journal={To be submitted},
-  year={2025}
+  year={2026}
 }
 
 📧 Contact
 
 For questions, please contact:
-Your Name – your.email@example.com
+Mansoor Fateh:mansoor_fateh@shahroodut.ac.ir
+Amene Vatanparast : amene.vatanparast@gmail.com
 
 
 ---
-
-# 🔗 Dataset Download Plan  
-
-Since journals often require **data availability**, here’s a plan:  
-
-1. **Clean your dataset** – ensure no copyright restrictions from video/image sources.  
-2. **Choose a hosting platform**:
-   - **Zenodo** (recommended, provides DOI, integrates with GitHub).  
-   - **Figshare** (common for academic datasets).  
-   - **Google Drive / OneDrive** (quick option, less formal).  
-3. **Upload dataset** (train/val/test folders, metadata, README).  
-4. **Generate a public link** and place it in the README under *Dataset*.  
-5. Update Table 2 caption and methods section to reference the dataset link for reproducibility.  
-
----
-
-👉 Would you like me to also **prepare a `train.py` script** (with your SR-MobileNet-MSA architecture) so you can include runnable code in your GitHub repo?
