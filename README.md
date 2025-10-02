@@ -29,18 +29,9 @@ Split:
 - **Validation:** 62 images (31 normal, 31 abnormal)  
 - **Test:** 152 images (76 normal, 76 abnormal)  
 
-👉 Dataset download link (to be released soon):  
-[Download Dataset](https://github.com/your-username/SR-MobileNet-MSA/dataset)  
+👉 Dataset download link:  
+[Download Dataset](https://drive.google.com/drive/folders/1CvmXGhaIGjn_ZBLIRoPtPuQTi6nQTaSr?usp=sharing)  
 
-*(If hosting externally, you can upload the dataset to **Zenodo**, **Figshare**, or **Google Drive** and replace this link.)*
-
----
-
-## 🛠 Installation
-```bash
-git clone https://github.com/your-username/SR-MobileNet-MSA.git
-cd SR-MobileNet-MSA
-pip install -r requirements.txt
 
 📦 Requirements
 
